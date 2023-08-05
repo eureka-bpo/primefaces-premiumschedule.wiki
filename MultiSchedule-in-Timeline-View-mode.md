@@ -10,4 +10,4 @@ Component MultiSchedule has additional attributes, which are specific for this v
 * [`eventMinWidth`](https://fullcalendar.io/docs/v5/eventMinWidth)
 
 Example view without any specific settings
-![](https://github.com/eureka-bpo/primefaces-premiumschedule/blob/master/timeline.png)
+![timeline](https://github.com/eureka-bpo/primefaces-premiumschedule/assets/91095147/e93ec99e-858d-41cf-842e-bd1946b1fb0c)
